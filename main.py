@@ -6,6 +6,8 @@ The entry is 162 characters, inside the 1-200 gate.
 
 import os
 
+# Router-voice confession: 23 devices, a neighbour named FreeWiFiPls, and
+# the 2019 password on the fridge — the reboot is an eviction, not a glitch.
 TEXT = "Connection lost: I counted 23 devices, one neighbour called FreeWiFiPls, and your password still taped to the fridge from 2019 — so I rebooted before he moved in."
 
 def main():
